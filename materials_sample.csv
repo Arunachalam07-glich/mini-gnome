@@ -1,0 +1,6 @@
+material_id,num_atoms,formation_energy
+mat_001,4,-5.2
+mat_002,6,-9.8
+mat_003,8,-12.5
+mat_004,10,-7.1
+mat_005,12,-15.3
