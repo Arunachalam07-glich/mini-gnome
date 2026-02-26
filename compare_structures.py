@@ -1,13 +1,12 @@
 import torch
 from model import MiniGNoME
 from cif_to_pyg import cif_to_pyg
-
-MODEL_PATH = "mini_gnome.pth"
+from paths import MODEL_PATH
 
 
 def load_model():
     model = MiniGNoME()
-    model.load_state_dict(torch.load(MODEL_PATH))
+    model.load_state_dict(torch.load(MODEL_PATH, map_location="cpu"))
     model.eval()
     return model
 
@@ -25,8 +24,8 @@ def compare(cif_a, cif_b):
     energy_a = predict_energy(model, cif_a)
     energy_b = predict_energy(model, cif_b)
 
-    print(f"{cif_a} → Energy = {energy_a:.4f}")
-    print(f"{cif_b} → Energy = {energy_b:.4f}\n")
+    print(f"{cif_a} -> Energy = {energy_a:.4f}")
+    print(f"{cif_b} -> Energy = {energy_b:.4f}\n")
 
     if energy_a < energy_b:
         print(f"Result: {cif_a} is predicted to be MORE stable than {cif_b}")

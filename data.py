@@ -21,8 +21,9 @@ def create_fake_crystal(num_atoms: int = 5) -> Data:
                 edge_index.append([i, j])
 
     edge_index = torch.tensor(edge_index).t().contiguous()
+    edge_attr = torch.ones((edge_index.size(1), 1), dtype=torch.float)
 
     # Fake energy target (negative = more stable)
     energy = -0.5 * x.sum()
 
-    return Data(x=x, edge_index=edge_index, y=energy.view(1, 1))
+    return Data(x=x, edge_index=edge_index, edge_attr=edge_attr, y=energy.view(1, 1))

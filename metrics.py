@@ -3,13 +3,12 @@ import math
 import torch
 from model import MiniGNoME
 from data import create_fake_crystal
-
-MODEL_PATH = "mini_gnome.pth"
+from paths import MODEL_PATH
 
 
 def load_model():
     model = MiniGNoME()
-    model.load_state_dict(torch.load(MODEL_PATH))
+    model.load_state_dict(torch.load(MODEL_PATH, map_location="cpu"))
     model.eval()
     return model
 

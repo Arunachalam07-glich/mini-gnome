@@ -1,5 +1,6 @@
 from pymatgen.core import Structure
 import math
+from paths import resolve_cif_path
 
 
 def distance(a, b):
@@ -10,12 +11,12 @@ def distance(a, b):
     )
 
 
-def cif_to_graph(filename="sample.cif", cutoff=3.0):
-    structure = Structure.from_file(filename)
+def cif_to_graph(filename="sample_1.cif", cutoff=3.0):
+    structure = Structure.from_file(resolve_cif_path(filename))
     num_atoms = len(structure)
 
     print(f"Loaded structure with {num_atoms} atoms")
-    print(f"Using cutoff distance = {cutoff} Å\n")
+    print(f"Using cutoff distance = {cutoff} Angstrom\n")
 
     edges = []
 
@@ -32,7 +33,7 @@ def cif_to_graph(filename="sample.cif", cutoff=3.0):
             if d <= cutoff:
                 edges.append((i, j, round(d, 3)))
 
-    print("Edges (atom_i → atom_j, distance):")
+    print("Edges (atom_i -> atom_j, distance):")
     for e in edges:
         print(e)
 

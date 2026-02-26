@@ -1,0 +1,138 @@
+gemstone_name,cif_filename,prototype_key,assignment_note
+Actinolite Cat's Eye,actinolite_cat_s_eye.cif,quartz,fallback_proxy
+Agate,agate.cif,quartz,silica_family
+Agate Geode,agate_geode.cif,quartz,silica_family
+Alexandrite,alexandrite.cif,spinel,exact_or_direct_rule
+Almandine Garnet,almandine_garnet.cif,spinel,garnet_family_proxy
+Amazonite,amazonite.cif,quartz,fallback_proxy
+Amber,amber.cif,quartz,amorphous_or_microcrystalline_proxy
+Ametrine,ametrine.cif,quartz,silica_family
+Amethyst,amethyst.cif,quartz,silica_family
+Amethyst Geode Slice,amethyst_geode_slice.cif,quartz,silica_family
+Ammolite,ammolite.cif,calcite,exact_or_direct_rule
+Andalusite,andalusite.cif,quartz,fallback_proxy
+Andradite,andradite.cif,spinel,garnet_family_proxy
+Anatase,anatase.cif,zircon,exact_or_direct_rule
+Apatite,apatite.cif,perovskite,apatite_proxy
+Aquamarine,aquamarine.cif,quartz,beryl_family_proxy
+Aragonite,aragonite.cif,calcite,exact_or_direct_rule
+Auralite,auralite.cif,quartz,silica_family
+Aventurine,aventurine.cif,quartz,silica_family
+Azurite,azurite.cif,perovskite,copper_carbonate_proxy
+Benitoite,benitoite.cif,quartz,fallback_proxy
+Beryl,beryl.cif,quartz,beryl_family_proxy
+Black Diamond,black_diamond.cif,diamond,exact_or_direct_rule
+Black Fire Opal,black_fire_opal.cif,quartz,amorphous_or_microcrystalline_proxy
+Black Opal,black_opal.cif,quartz,amorphous_or_microcrystalline_proxy
+Bloodstone,bloodstone.cif,quartz,silica_family
+Blue Lace Agate,blue_lace_agate.cif,quartz,silica_family
+Blue Mist Chalcedony,blue_mist_chalcedony.cif,quartz,silica_family
+Blue Moonstone,blue_moonstone.cif,perovskite,feldspar_proxy
+Boulder Opal,boulder_opal.cif,quartz,amorphous_or_microcrystalline_proxy
+Carnelian,carnelian.cif,quartz,silica_family
+Cat's Eye Apatite,cat_s_eye_apatite.cif,perovskite,apatite_proxy
+Cat's Eye Aquamarine,cat_s_eye_aquamarine.cif,quartz,beryl_family_proxy
+Cat's Eye Moonstone,cat_s_eye_moonstone.cif,perovskite,feldspar_proxy
+Cat's Eye Opal,cat_s_eye_opal.cif,quartz,amorphous_or_microcrystalline_proxy
+Cat's Eye Scapolite,cat_s_eye_scapolite.cif,quartz,fallback_proxy
+Chalcedony,chalcedony.cif,quartz,silica_family
+Charoite,charoite.cif,quartz,fallback_proxy
+Chocolate Opal,chocolate_opal.cif,quartz,amorphous_or_microcrystalline_proxy
+Chrysanthemum Stone,chrysanthemum_stone.cif,quartz,fallback_proxy
+Chrysoberyl,chrysoberyl.cif,spinel,exact_or_direct_rule
+Chrysoberyl Cat's Eye,chrysoberyl_cat_s_eye.cif,spinel,exact_or_direct_rule
+Chrysocolla,chrysocolla.cif,quartz,fallback_proxy
+Chrysoprase,chrysoprase.cif,quartz,fallback_proxy
+Chrysotile,chrysotile.cif,quartz,phyllosilicate_proxy
+Citrine,citrine.cif,quartz,silica_family
+Color Change Diaspore,color_change_diaspore.cif,zircon,exact_or_direct_rule
+Color Change Fluorite,color_change_fluorite.cif,fluorite,exact_or_direct_rule
+Color Change Garnet,color_change_garnet.cif,spinel,garnet_family_proxy
+Coral,coral.cif,quartz,amorphous_or_microcrystalline_proxy
+Corundum,corundum.cif,corundum,exact_or_direct_rule
+Covellite,covellite.cif,sphalerite,sulfide_proxy
+Danburite,danburite.cif,quartz,fallback_proxy
+Demantoid,demantoid.cif,spinel,garnet_family_proxy
+Demantoid Garnet,demantoid_garnet.cif,spinel,garnet_family_proxy
+Dendritic Agate,dendritic_agate.cif,quartz,silica_family
+Diamond,diamond.cif,diamond,exact_or_direct_rule
+Diopside,diopside.cif,spinel,silicate_chain_proxy
+Drusy Amethyst,drusy_amethyst.cif,quartz,silica_family
+Drusy Azurite,drusy_azurite.cif,perovskite,copper_carbonate_proxy
+Drusy Citrine,drusy_citrine.cif,quartz,silica_family
+Drusy Variscite,drusy_variscite.cif,perovskite,phosphate_proxy
+Emerald,emerald.cif,quartz,beryl_family_proxy
+Enstatite,enstatite.cif,spinel,silicate_chain_proxy
+Fancy Topaz,fancy_topaz.cif,zircon,exact_or_direct_rule
+Fire Agate,fire_agate.cif,quartz,silica_family
+Fire Opal,fire_opal.cif,quartz,amorphous_or_microcrystalline_proxy
+Fluorite,fluorite.cif,fluorite,exact_or_direct_rule
+Fossil Coral,fossil_coral.cif,quartz,amorphous_or_microcrystalline_proxy
+Garnet,garnet.cif,spinel,garnet_family_proxy
+Golden Beryl,golden_beryl.cif,quartz,beryl_family_proxy
+Goshenite,goshenite.cif,quartz,beryl_family_proxy
+Grandidierite,grandidierite.cif,quartz,fallback_proxy
+Grossular Garnet,grossular_garnet.cif,spinel,garnet_family_proxy
+Hauyne,hauyne.cif,nacl,feldspathoid_proxy
+Hawk's Eye,hawk_s_eye.cif,quartz,silica_family
+Heliodor,heliodor.cif,quartz,beryl_family_proxy
+Hematite,hematite.cif,corundum,iron_oxide_proxy
+Hemimorphite,hemimorphite.cif,quartz,fallback_proxy
+Herkimer Diamond,herkimer_diamond.cif,quartz,herkimer_diamond_quartz_variety
+Hiddenite,hiddenite.cif,spinel,silicate_chain_proxy
+Howlite,howlite.cif,calcite,exact_or_direct_rule
+Hydrogrossular,hydrogrossular.cif,spinel,garnet_family_proxy
+Idocrase,idocrase.cif,spinel,zoisite_vesuvianite_proxy
+Imperial Garnet,imperial_garnet.cif,spinel,garnet_family_proxy
+Imperial Topaz,imperial_topaz.cif,zircon,exact_or_direct_rule
+Indicolite,indicolite.cif,quartz,tourmaline_proxy
+Iolite,iolite.cif,quartz,fallback_proxy
+Jasper,jasper.cif,quartz,silica_family
+Kunzite,kunzite.cif,spinel,silicate_chain_proxy
+Kyanite,kyanite.cif,quartz,fallback_proxy
+Lapis Lazuli,lapis_lazuli.cif,nacl,feldspathoid_proxy
+Larimar,larimar.cif,quartz,fallback_proxy
+Lepidocrocite,lepidocrocite.cif,corundum,iron_oxide_proxy
+Malachite,malachite.cif,perovskite,copper_carbonate_proxy
+Maxixe Beryl,maxixe_beryl.cif,quartz,beryl_family_proxy
+Mexican Cherry Opal,mexican_cherry_opal.cif,quartz,amorphous_or_microcrystalline_proxy
+Mexican Matrix Opal,mexican_matrix_opal.cif,quartz,amorphous_or_microcrystalline_proxy
+Moonstone,moonstone.cif,perovskite,feldspar_proxy
+Morganite,morganite.cif,quartz,beryl_family_proxy
+Mookaite,mookaite.cif,quartz,silica_family
+Nephrite,nephrite.cif,quartz,phyllosilicate_proxy
+Obsidian,obsidian.cif,quartz,amorphous_or_microcrystalline_proxy
+Orthoclase,orthoclase.cif,perovskite,feldspar_proxy
+Padparadscha,padparadscha.cif,corundum,exact_or_direct_rule
+Paraiba Tourmaline,paraiba_tourmaline.cif,quartz,tourmaline_proxy
+Peacock Ore,peacock_ore.cif,sphalerite,sulfide_proxy
+Peacock Topaz,peacock_topaz.cif,zircon,exact_or_direct_rule
+Peridot,peridot.cif,spinel,silicate_chain_proxy
+Phenakite,phenakite.cif,quartz,fallback_proxy
+Pietersite,pietersite.cif,quartz,silica_family
+Prasiolite,prasiolite.cif,quartz,silica_family
+Ruby,ruby.cif,corundum,exact_or_direct_rule
+Rhodonite,rhodonite.cif,quartz,fallback_proxy
+Sapphire,sapphire.cif,corundum,exact_or_direct_rule
+Sardonyx,sardonyx.cif,quartz,silica_family
+Scapolite,scapolite.cif,quartz,fallback_proxy
+Serpentine,serpentine.cif,quartz,phyllosilicate_proxy
+Snowflake Obsidian,snowflake_obsidian.cif,quartz,amorphous_or_microcrystalline_proxy
+Sphalerite,sphalerite.cif,sphalerite,exact_or_direct_rule
+Sphene,sphene.cif,zircon,exact_or_direct_rule
+Spinel,spinel.cif,spinel,exact_or_direct_rule
+Sugilite,sugilite.cif,quartz,fallback_proxy
+Tanzanite,tanzanite.cif,spinel,zoisite_vesuvianite_proxy
+Teal Topaz,teal_topaz.cif,zircon,exact_or_direct_rule
+Tektite,tektite.cif,quartz,amorphous_or_microcrystalline_proxy
+Thulite,thulite.cif,spinel,zoisite_vesuvianite_proxy
+Titanium Quartz,titanium_quartz.cif,quartz,silica_family
+Topaz,topaz.cif,zircon,exact_or_direct_rule
+Tree Agate,tree_agate.cif,quartz,silica_family
+Turquoise,turquoise.cif,perovskite,phosphate_proxy
+Uvarovite,uvarovite.cif,spinel,garnet_family_proxy
+Variscite,variscite.cif,perovskite,phosphate_proxy
+Watermelon Tourmaline,watermelon_tourmaline.cif,quartz,tourmaline_proxy
+White Zircon,white_zircon.cif,zircon,exact_or_direct_rule
+Zircon,zircon.cif,zircon,exact_or_direct_rule
+Zultanite,zultanite.cif,zircon,exact_or_direct_rule

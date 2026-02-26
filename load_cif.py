@@ -1,8 +1,9 @@
 from pymatgen.core import Structure
+from paths import DEFAULT_SAMPLE_CIF, resolve_cif_path
 
 
-def load_cif(filename="sample.cif"):
-    structure = Structure.from_file(filename)
+def load_cif(filename=DEFAULT_SAMPLE_CIF):
+    structure = Structure.from_file(resolve_cif_path(filename))
 
     print(f"Loaded structure with {len(structure)} atoms\n")
 

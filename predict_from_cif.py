@@ -1,18 +1,17 @@
 import torch
 from model import MiniGNoME
 from cif_to_pyg import cif_to_pyg
-
-MODEL_PATH = "mini_gnome.pth"
+from paths import DEFAULT_SAMPLE_CIF, MODEL_PATH
 
 
 def load_model():
     model = MiniGNoME()
-    model.load_state_dict(torch.load(MODEL_PATH))
+    model.load_state_dict(torch.load(MODEL_PATH, map_location="cpu"))
     model.eval()
     return model
 
 
-def predict_cif(filename="sample.cif", runs=10):
+def predict_cif(filename=DEFAULT_SAMPLE_CIF, runs=10):
     model = load_model()
     energies = []
 

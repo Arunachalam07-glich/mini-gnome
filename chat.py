@@ -2,13 +2,12 @@ import torch
 import re
 from model import MiniGNoME
 from data import create_fake_crystal
-
-MODEL_PATH = "mini_gnome.pth"
+from paths import MODEL_PATH
 
 
 def load_model():
     model = MiniGNoME()
-    model.load_state_dict(torch.load(MODEL_PATH))
+    model.load_state_dict(torch.load(MODEL_PATH, map_location="cpu"))
     model.eval()
     return model
 
@@ -56,7 +55,7 @@ def predict_with_confidence(model, num_atoms: int, samples: int = 10):
 
 def chat():
     model = load_model()
-    print("Mini-GNoME loaded 🤖")
+    print("Mini-GNoME loaded")
     print("Examples you can try:")
     print("- 5")
     print("- predict energy for 7 atoms")
@@ -68,7 +67,7 @@ def chat():
         user_input = input("You: ").lower()
 
         if user_input == "exit":
-            print("Mini-GNoME: Goodbye 👋")
+            print("Mini-GNoME: Goodbye")
             break
 
         num_atoms = extract_number(user_input)
@@ -86,7 +85,7 @@ def chat():
         print(
             f"Mini-GNoME: Predicted energy for {num_atoms} atoms = {mean_energy:.4f}"
         )
-        print(f"Mini-GNoME: Confidence (± std dev) = {confidence:.4f}")
+        print(f"Mini-GNoME: Confidence (+/- std dev) = {confidence:.4f}")
         print(f"Mini-GNoME: {explanation}\n")
 
 
